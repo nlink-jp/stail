@@ -255,4 +255,3 @@ func readSecret(prompt string) (string, error) {
 	}
 	return strings.TrimSpace(string(b)), nil
 }
-

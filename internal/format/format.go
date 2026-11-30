@@ -51,13 +51,13 @@ func WriteMessage(w io.Writer, msg slack.Message, fmt Format) error {
 type exportedMessage struct {
 	UserID              string               `json:"user_id"`
 	UserName            string               `json:"user_name,omitempty"`
-	PostType            slack.PostType        `json:"post_type,omitempty"`
+	PostType            slack.PostType       `json:"post_type,omitempty"`
 	Timestamp           string               `json:"timestamp"`
 	TimestampUnix       string               `json:"timestamp_unix"`
 	Text                string               `json:"text"`
-	Files               []exportedFile        `json:"files"`
-	Attachments         []exportedAttachment  `json:"attachments,omitempty"`
-	Blocks              json.RawMessage       `json:"blocks,omitempty"`
+	Files               []exportedFile       `json:"files"`
+	Attachments         []exportedAttachment `json:"attachments,omitempty"`
+	Blocks              json.RawMessage      `json:"blocks,omitempty"`
 	ThreadTimestampUnix string               `json:"thread_timestamp_unix,omitempty"`
 	IsReply             bool                 `json:"is_reply"`
 }

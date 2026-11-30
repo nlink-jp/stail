@@ -85,8 +85,8 @@ func TestListChannels_Pagination(t *testing.T) {
 		callCount++
 		if query["cursor"] == "" {
 			return map[string]interface{}{
-				"ok":       true,
-				"channels": []map[string]interface{}{{"id": "C001", "name": "ch1"}},
+				"ok":                true,
+				"channels":          []map[string]interface{}{{"id": "C001", "name": "ch1"}},
 				"response_metadata": map[string]string{"next_cursor": "next-page"},
 			}, nil
 		}
